@@ -1,13 +1,9 @@
-import GenreBadge                  from "@/components/GenreBadge";
-import {MusicServiceLinks}         from "@/components/MusicServiceLinks";
+import {GenreBadge, MusicServiceLinks, OpEdBadge, SongInfoModal, YTVideoInfoModal} from "@/components/";
 
-import OpEdBadge                            from "@/components/OpEdBadge";
-import SongInfoModal from "@/components/SongInfoModal";
-import YTVideoInfoModal from "@/components/YTVideoInfoModal";
-import { Song, YouTubeVideo}          from "@/types";
-import {Info} from "lucide-react";
+import {Song, YouTubeVideo}                 from "@/types";
+import {Info}                               from "lucide-react";
+import Image                                from "next/image";
 import React, {useEffect, useRef, useState} from "react";
-import Image from "next/image";
 
 
 /**
@@ -18,7 +14,7 @@ const VideoCard: React.FC<{
   songs: Song[];
   handleGenreClick: (tag: string) => void;
   handleTextSearch: (q: string) => void;
-}> = ({ videoData, songs, handleGenreClick, handleTextSearch }) => {
+}> = ({videoData, songs, handleGenreClick, handleTextSearch}) => {
 
   const [openInfo, setOpenInfo] = useState<string | null>(null);
   const [openVideoInfo, setOpenVideoInfo] = useState(false);
@@ -77,9 +73,9 @@ const VideoCard: React.FC<{
           {/*  {formatDuration(videoData?.contentDetails.duration)}*/}
           {/*</div>*/}
         </a>
-      {/*</div>*/}
+        {/*</div>*/}
 
-      {/*<div className="flex-grow md:w-2/3">*/}
+        {/*<div className="flex-grow md:w-2/3">*/}
         <div className="flex justify-between items-start mb-2">
           <a
             href={`https://www.youtube.com/watch?v=${videoData?.id}`}
@@ -95,7 +91,7 @@ const VideoCard: React.FC<{
             className="ml-2 p-1 text-gray-500 dark:text-gray-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors"
             title="動画情報を表示"
           >
-            <Info size={20} />
+            <Info size={20}/>
           </button>
         </div>
 
@@ -112,7 +108,7 @@ const VideoCard: React.FC<{
                   onClick={() => setOpenInfo(openInfo === song.title ? null : song.title)}
                   title="曲情報を表示"
                 >
-                  <Info size={18} />
+                  <Info size={18}/>
                 </button>
                 <a
                   href={`https://www.youtube.com/watch?v=${song.videoId}${song.timestamp ? `&t=${song.timestamp}s` : ""}`}
@@ -123,8 +119,8 @@ const VideoCard: React.FC<{
                   {song.title}
                 </a>
 
-                <GenreBadge genre={song.info?.genre} onClick={handleGenreClick} />
-                <OpEdBadge opEd={song.info?.opEd || ""} onClick={handleGenreClick} />
+                <GenreBadge genre={song.info?.genre} onClick={handleGenreClick}/>
+                <OpEdBadge opEd={song.info?.opEd || ""} onClick={handleGenreClick}/>
 
                 {/*{songCountBadge} /!* 歌数バッジをここに配置 *!/*/}
 

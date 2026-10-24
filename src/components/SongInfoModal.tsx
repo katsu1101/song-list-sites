@@ -1,9 +1,7 @@
-import GenreBadge                   from "@/components/GenreBadge";
-import OpEdBadge                                       from "@/components/OpEdBadge";
+import {GenreBadge, OpEdBadge}                         from "@/components";
 import {Song, STREAMING_SERVICES, StreamingServiceKey} from "@/types";
-import React, { useRef, useEffect }                    from "react";
-import { Search }                   from "lucide-react"; // アイコンをインポート（lucide-reactを使用）
-import { X } from "lucide-react"; // アイコンをインポート
+import {Search, X}                                     from "lucide-react"; // アイコンをインポート（lucide-reactを使用） // アイコンをインポート
+import React, {useEffect, useRef}                      from "react";
 
 /**
  * 曲情報モーダル
@@ -12,7 +10,7 @@ const SongInfoModal: React.FC<{
   song: Song;
   onClose: () => void;
   onTextSearch: (q: string) => void;
-}> = ({ song, onClose, onTextSearch }) => {
+}> = ({song, onClose, onTextSearch}) => {
   const infoRef = useRef<HTMLDivElement>(null);
 
   const handleSearch = (q: string) => {
@@ -46,10 +44,11 @@ const SongInfoModal: React.FC<{
         ref={infoRef}
         className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-2xl w-full max-w-lg md:max-w-xl max-h-[90vh] overflow-y-auto transform transition-all duration-300 scale-100"
       >
-        <h2 className="text-xl font-bold mb-4 text-gray-900 dark:text-white border-b pb-2 flex justify-between items-center">
+        <h2
+          className="text-xl font-bold mb-4 text-gray-900 dark:text-white border-b pb-2 flex justify-between items-center">
           曲の詳細情報
           <button onClick={onClose} className="text-gray-500 hover:text-red-500">
-            <X size={24} />
+            <X size={24}/>
           </button>
         </h2>
 
@@ -93,7 +92,7 @@ const SongInfoModal: React.FC<{
                   className="ml-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300"
                   onClick={() => handleSearch(song.info?.work || '')}
                 >
-                  <Search size={16} />
+                  <Search size={16}/>
                 </button>
               </td>
             </tr>
@@ -120,7 +119,7 @@ const SongInfoModal: React.FC<{
                   className="ml-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300"
                   onClick={() => handleSearch(song.info?.lyricist || '')}
                 >
-                  <Search size={16} />
+                  <Search size={16}/>
                 </button>
               </td>
             </tr>
@@ -135,7 +134,7 @@ const SongInfoModal: React.FC<{
                   className="ml-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300"
                   onClick={() => handleSearch(song.info?.composer || '')}
                 >
-                  <Search size={16} />
+                  <Search size={16}/>
                 </button>
               </td>
             </tr>
@@ -150,7 +149,7 @@ const SongInfoModal: React.FC<{
                   className="ml-2 text-gray-500 hover:text-gray-700 dark:hover:text-gray-300"
                   onClick={() => handleSearch(song.info?.arranger || '')}
                 >
-                  <Search size={16} />
+                  <Search size={16}/>
                 </button>
               </td>
             </tr>
@@ -187,8 +186,8 @@ const SongInfoModal: React.FC<{
               </td>
             </tr>
           )}
-        </tbody>
-      </table>
+          </tbody>
+        </table>
 
         <button
           className="mt-4 w-full px-4 py-2 text-white bg-red-600 rounded-md hover:bg-red-700 focus:outline-none transition-colors"

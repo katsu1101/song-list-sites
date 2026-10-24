@@ -1,7 +1,7 @@
 import axios                from "axios";
 import dotenv               from "dotenv";
 import {chromium}           from 'playwright';
-import {Song, YouTubeVideo} from "../../src/types";
+import {Song, YouTubeVideo} from "@/types";
 
 // 配列を指定したサイズごとに分割する関数
 const chunkArray = <T>(arr: T[], size: number): T[][] =>
@@ -47,7 +47,7 @@ export async function scrapeSongList(url: string, source: number) {
 
   const data = await page.evaluate((source) => {
     let currentDate = ""; // 直前の日時を保存
-    const results: any[] = [];
+    const results: Song[] = [];
 
     const targetDiv = document.querySelector(".post-body.entry-content");
 
@@ -83,9 +83,9 @@ export async function scrapeSongList(url: string, source: number) {
           if (text.startsWith("♪")) {
             artist = text.replace("♪", "").trim();
           } else if (text.startsWith("『") && text.endsWith("』")) {
-            work = text.replace(/『|』/g, "").trim();
+            work = text.replace(/[『』]/g, "").trim();
           } else if (text.startsWith("(") && text.endsWith(")")) {
-            note = text.replace(/\(|\)/g, "").trim();
+            note = text.replace(/[()]/g, "").trim();
           } else {
             title = text;
           }
@@ -140,60 +140,6 @@ export async function scrapeSongList(url: string, source: number) {
 
   return data;
 }
-
-export async function scrapeLinkList(url: string) {
-  const browser = await chromium.launch({headless: true});
-  const page = await browser.newPage();
-
-  await page.goto(url, {waitUntil: "domcontentloaded"});
-
-  // ブラウザの console.log を Node.js 側でキャッチ
-  page.on("console", (msg) => {
-    console.log(`BROWSER LOG: ${msg.text()}`);
-  });
-
-  const data = await page.evaluate((): { title: string, url: string }[] => {
-    const results: { title: string, url: string }[] = [];
-    const targetDiv = document.querySelector(".post-body.entry-content");
-
-    if (!targetDiv) return [];
-
-    targetDiv.childNodes.forEach((node) => {
-
-      let title = "";
-      let url = "";
-      if (node.childNodes.length < 1) {
-        return
-      }
-
-      // `p` タグの内容を取得
-      node.childNodes.forEach((child) => {
-        if (child.nodeType === Node.TEXT_NODE) {
-          // テキストノードの処理
-          const text = (child as Element).textContent?.trim();
-          if (!text) return;
-          title = text;
-        } else if (child.nodeType === Node.ELEMENT_NODE) {
-          if ((child as Element).tagName === "A") {
-            // `<a>` タグの処理（YouTube URL 抽出）
-            url = (child as Element).getAttribute("href") || "";
-            if (!url) return;
-          }
-        }
-      });
-      if (title === "") return
-      results.push({
-        title,
-        url
-      })
-    });
-    return results;
-  });
-
-  await browser.close();
-  return data;
-}
-
 
 function extractVideoId(url: string): string | null {
   try {

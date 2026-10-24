@@ -3,6 +3,10 @@
   "compilerOptions": {
     "module": "CommonJS",  // ✅ Node.js 用に CommonJS を使用
     "moduleResolution": "node",
-    "esModuleInterop": true  // ✅ 追加
+    "esModuleInterop": true,  // ✅ 追加
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    }
   }
 }
