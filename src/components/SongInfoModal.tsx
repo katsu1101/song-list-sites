@@ -1,6 +1,7 @@
 import {GenreBadge, OpEdBadge}                         from "@/components";
 import {Song, STREAMING_SERVICES, StreamingServiceKey} from "@/types";
 import {Search, X}                                     from "lucide-react"; // アイコンをインポート（lucide-reactを使用） // アイコンをインポート
+import Image                                           from "next/image";
 import React, {useEffect, useRef}                      from "react";
 
 /**
@@ -173,7 +174,7 @@ const SongInfoModal: React.FC<{
                       className="mr-4 text-blue-500 hover:text-blue-700 dark:hover:text-blue-300 flex items-center"
                     >
                       {service.icon !== "" && (
-                        <img
+                        <Image
                           src={service.icon}
                           alt={service.title}
                           className="h-5 ml-2 mr-1 object-contain"
