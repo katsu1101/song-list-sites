@@ -13,13 +13,13 @@ importers:
         version: 16.3.8
       '@next/third-parties':
         specifier: ^16.1.1
-        version: 16.1.1(next@16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(react@19.0.0)
+        version: 16.1.1(next@16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(react@19.0.0)
       '@nuxtjs/tailwindcss':
         specifier: ^6.13.1
         version: 6.13.1(ts-node@10.9.2(@types/node@20.17.19)(typescript@5.7.3))
       axios:
-        specifier: 1.20.0
-        version: 1.20.0
+        specifier: 1.21.0
+        version: 1.21.0
       dotenv:
         specifier: ^16.4.7
         version: 16.4.7
@@ -27,17 +27,17 @@ importers:
         specifier: ^0.477.0
         version: 0.477.0(react@19.0.0)
       next:
-        specifier: 16.4.1
-        version: 16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+        specifier: 16.5.0-canary.39
+        version: 16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       next-pwa:
         specifier: ^5.6.0
-        version: 5.6.0(@babel/core@7.28.5)(@types/babel__core@7.20.5)(next@16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(webpack@5.98.0)
+        version: 5.6.0(@babel/core@7.28.5)(@types/babel__core@7.20.5)(next@16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(webpack@5.98.0)
       next-seo:
         specifier: ^6.6.0
-        version: 6.6.0(next@16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+        version: 6.6.0(next@16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       papaparse:
-        specifier: ^5.5.2
-        version: 5.5.2
+        specifier: 5.7.1
+        version: 5.7.1
       playwright:
         specifier: ^1.50.1
         version: 1.50.1
@@ -1129,60 +1129,60 @@ packages:
   '@next/env@16.3.8':
     resolution: {integrity: sha512-Al9zqHVV7TJv0eFuOU4U7Lvv74PTih4Ch63sk2xCIpSTkE3udFnaOcnzP2lQVymiL7yS9Cj2iClUXlR3EQ5sEw==}
 
-  '@next/env@16.4.1':
-    resolution: {integrity: sha512-5sUUrrSvs/2/2LnLoesybMGx12EtPB46fdZ6RhAw0XDGSPxU2LFyQBB7yuEiOFFJPKmBY6+q2jTr1/AMbnp0/g==}
+  '@next/env@16.5.0-canary.39':
+    resolution: {integrity: sha512-g5KgfMhNlBdZ4iqWZUEw3jsMjzC9UZCteEIsi3F+FxmVtx+PUw6SumLX0ir2cXbBG9EIrHemN2vGilnCi+y8cA==}
 
   '@next/eslint-plugin-next@15.1.7':
     resolution: {integrity: sha512-kRP7RjSxfTO13NE317ek3mSGzoZlI33nc/i5hs1KaWpK+egs85xg0DJ4p32QEiHnR0mVjuUfhRIun7awqfL7pQ==}
 
-  '@next/swc-darwin-arm64@16.4.1':
-    resolution: {integrity: sha512-U+hQ5Gj3fpzf4fveTIF3dpUFYhaSW8vHhdAnbiIomzXzg7boreYFgBqprepXFtW4sw+aTttiNmg0gew/iFNhbg==}
+  '@next/swc-darwin-arm64@16.5.0-canary.39':
+    resolution: {integrity: sha512-jGNDxzlT8hAm/mipnXB8zuvspvbFWkwBpwNBpCGfKltjflYxZqNrcVmJ4XMmo46pWR5Up4Bz30i06ClJU27pNQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@next/swc-darwin-x64@16.4.1':
-    resolution: {integrity: sha512-/hqC3V1XLUjhMASf/WridKdO9FXoEgN3HBWmtKbj00MPgnltutfraWJ3bYTpCRIgEIpbjJyOVLpYgAhh/BkdcQ==}
+  '@next/swc-darwin-x64@16.5.0-canary.39':
+    resolution: {integrity: sha512-rKQjUlcUWKK5OfsSz935tBf1b2zS0A7Ey9BZb+k4p5/1RxIwdY3DRXhLSSxNxupj4X1bj5RFDz2SQ905WFOCyQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-linux-arm64-gnu@16.4.1':
-    resolution: {integrity: sha512-GHzncHbcaS9g95kcvTNtKQW3aCLoR+xc3Jm7qrkpk1R+D2BjMHIPyvQGRPKCdMX95BsH/421jBUK06q9tEwzjw==}
+  '@next/swc-linux-arm64-gnu@16.5.0-canary.39':
+    resolution: {integrity: sha512-n8OihYfcgFlmdH5+9GsqkwfcCBLr0Xhdq6zpTCBTJJ+v6Kb+z2XGqHGfgD/rq7ZDuLY74/01pPfvDU1Cg5xKGg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-arm64-musl@16.4.1':
-    resolution: {integrity: sha512-1SuJyDxW/PR9dHJat/ZRgcYLhuSZ+1psP4DlKb2tKIuXbjygqpLrJWRSq+onZQBv8LcmU67EIrmb6c3XTaJLjw==}
+  '@next/swc-linux-arm64-musl@16.5.0-canary.39':
+    resolution: {integrity: sha512-yj5g0XefLKlAIFnRT2j6DeHSBzJDtptRGxA2rRWzX3NLiZ+11XLH36EnV7HLV5jsytyGt5pB0EMCdR46q8FsrA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-linux-x64-gnu@16.4.1':
-    resolution: {integrity: sha512-Istng1hMGp9TGO4lUqeKLd70MPN/OOkucVTP2Nmj+gLkwBgmPqUw8CJYBCC7nbl/B/23bBCcjCI5Hsh6hazC1A==}
+  '@next/swc-linux-x64-gnu@16.5.0-canary.39':
+    resolution: {integrity: sha512-8zDoBvKEiOf7xMudirofEDceXCza48EcUL89DBjVep/m9rhmFU5CTNBBVpSKjNkQr7OM4FhPELGsz3cmGPVHOQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@next/swc-linux-x64-musl@16.4.1':
-    resolution: {integrity: sha512-aSC9wMNiZRRFVpPkPWBzRwLQxIGm/CiQcXyFF1XNcgodb+uMxdk7aSSGGpDXCbnvZdf4itjHxpOd5h7i7zaiYw==}
+  '@next/swc-linux-x64-musl@16.5.0-canary.39':
+    resolution: {integrity: sha512-/Pf8NZvKIDV8gD7gpKLLg/8TSVDCfUQ+PXjFJ9TGC53jvSwgzcOtvNPFLM6DqNqIIONkDAnpHHL+CbQeRKvC9Q==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@next/swc-win32-arm64-msvc@16.4.1':
-    resolution: {integrity: sha512-t/myvwFDlypMUjRvbBf8qLPyuaB0iXYYdBtwMt6DM6f+60wtGr4bSYholdPqNeV5VUXZhrpMwfza829kmhS3iA==}
+  '@next/swc-win32-arm64-msvc@16.5.0-canary.39':
+    resolution: {integrity: sha512-hlwvPyN6NOEQRTdukh4mUjXdRkI8gBL0Ipv0Nf6bI3Cd1eU4JrWc8L8sLQBrIfSvSfYYLMzFcC0O05GGkUXGww==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@next/swc-win32-x64-msvc@16.4.1':
-    resolution: {integrity: sha512-6ICqPo9awCkrtYNPhwkx1uU7rlFWrZRrIboDHS2LU+jv088UBYQtmJ25h6pCp27/+FZjF6BQ4Te4ErugyMeuBg==}
+  '@next/swc-win32-x64-msvc@16.5.0-canary.39':
+    resolution: {integrity: sha512-N3/ZMpKaOmLzf6jm1yzY5OAWPwpf7gw3uuWv5/ICyCfseg4LKcT451DzHOtkmIGmLGFAxFKdCJsM/pI3/XUWWw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -1771,8 +1771,8 @@ packages:
     resolution: {integrity: sha512-RE3mdQ7P3FRSe7eqCWoeQ/Z9QXrtniSjp1wUjt5nRC3WIpz5rSCve6o3fsZ2aCpJtrZjSZgjwXAoTO5k4tEI0w==}
     engines: {node: '>=4'}
 
-  axios@1.20.0:
-    resolution: {integrity: sha512-r8aOh8j9cGKpgQAqpzrUHnSIc6a59Y3Xf/cv8sy1DrHCkZHzQGEuoq1tARk6qSyDdtQGSDgpb9kFlruzPvrgwg==}
+  axios@1.21.0:
+    resolution: {integrity: sha512-YCzXMB53Q9PZBsh7yN7wtapit4WepwcHS2fP8QhGsBxSz5YtgYobV7GGlWlAJi+RxfU77GQTQi2DSLUma42EYA==}
 
   axobject-query@4.1.0:
     resolution: {integrity: sha512-qIj0G9wZbMGNLjLmg1PT6v2mE9AH2zlnADJD/2tC6E00hgmhUOfEB6greHPAfLRSufHqROIUTkw6E+M3lH0PTQ==}
@@ -3570,8 +3570,8 @@ packages:
       react: '>=16.0.0'
       react-dom: '>=16.0.0'
 
-  next@16.4.1:
-    resolution: {integrity: sha512-uc657V62E34fOI6W5NtG9IzwsPcms0Z60grz2MJGtglgD+pTFnNt4Yw2PzaU622tfX4vhrDgLZzicE2YlhI20Q==}
+  next@16.5.0-canary.39:
+    resolution: {integrity: sha512-PtlQCP0hwV6l20tuNnp0KaBL6R3vDDLL0wvQOFZ0nXjTg1EoiMV+A99QF2L8c42j7j2+zaprB+EoyiEvJdOtxw==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
@@ -3718,8 +3718,8 @@ packages:
   package-json-from-dist@1.0.1:
     resolution: {integrity: sha512-UEZIS3/by4OC8vL3P2dTXRETpebLI2NiI5vIrjaD/5UtrkFX/tNbwjTSRAGC/+7CAo2pIcBaRgWmcBBHcsaCIw==}
 
-  papaparse@5.5.2:
-    resolution: {integrity: sha512-PZXg8UuAc4PcVwLosEEDYjPyfWnTEhOrUfdv+3Bx+NuAb+5NhDmXzg5fHWmdCh1mP5p7JAZfFr3IMQfcntNAdA==}
+  papaparse@5.7.1:
+    resolution: {integrity: sha512-qOR+UDWv6D3hMxnWWOk0ZpBdCkd+kw5Yh7aXOaNSQU8A+73EA2bhW7EiUix/hY0yulUi5FRvt7PpYSI2VDvY0g==}
 
   parent-module@1.0.1:
     resolution: {integrity: sha512-GQ2EWRpQV8/o+Aw8YqtfZZPfNRWZYkbidE9k5rpl/hC3vtHHBfGm2Ifi6qWV+coDGkrUKZAxE3Lot5kcsRlh+g==}
@@ -6113,39 +6113,39 @@ snapshots:
 
   '@next/env@16.3.8': {}
 
-  '@next/env@16.4.1': {}
+  '@next/env@16.5.0-canary.39': {}
 
   '@next/eslint-plugin-next@15.1.7':
     dependencies:
       fast-glob: 3.3.1
 
-  '@next/swc-darwin-arm64@16.4.1':
+  '@next/swc-darwin-arm64@16.5.0-canary.39':
     optional: true
 
-  '@next/swc-darwin-x64@16.4.1':
+  '@next/swc-darwin-x64@16.5.0-canary.39':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@16.4.1':
+  '@next/swc-linux-arm64-gnu@16.5.0-canary.39':
     optional: true
 
-  '@next/swc-linux-arm64-musl@16.4.1':
+  '@next/swc-linux-arm64-musl@16.5.0-canary.39':
     optional: true
 
-  '@next/swc-linux-x64-gnu@16.4.1':
+  '@next/swc-linux-x64-gnu@16.5.0-canary.39':
     optional: true
 
-  '@next/swc-linux-x64-musl@16.4.1':
+  '@next/swc-linux-x64-musl@16.5.0-canary.39':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@16.4.1':
+  '@next/swc-win32-arm64-msvc@16.5.0-canary.39':
     optional: true
 
-  '@next/swc-win32-x64-msvc@16.4.1':
+  '@next/swc-win32-x64-msvc@16.5.0-canary.39':
     optional: true
 
-  '@next/third-parties@16.1.1(next@16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(react@19.0.0)':
+  '@next/third-parties@16.1.1(next@16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(react@19.0.0)':
     dependencies:
-      next: 16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      next: 16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       react: 19.0.0
       third-party-capital: 1.0.20
 
@@ -6809,7 +6809,7 @@ snapshots:
 
   axe-core@4.10.2: {}
 
-  axios@1.20.0:
+  axios@1.21.0:
     dependencies:
       follow-redirects: 1.16.1
       form-data: 4.0.6
@@ -7311,7 +7311,7 @@ snapshots:
       has-property-descriptors: 1.0.2
       has-proto: 1.2.0
       has-symbols: 1.1.0
-      hasown: 2.0.2
+      hasown: 2.0.4
       internal-slot: 1.1.0
       is-array-buffer: 3.0.5
       is-callable: 1.2.7
@@ -7375,11 +7375,11 @@ snapshots:
       es-errors: 1.3.0
       get-intrinsic: 1.3.0
       has-tostringtag: 1.0.2
-      hasown: 2.0.2
+      hasown: 2.0.4
 
   es-shim-unscopables@1.1.0:
     dependencies:
-      hasown: 2.0.2
+      hasown: 2.0.4
 
   es-to-primitive@1.3.0:
     dependencies:
@@ -7660,7 +7660,7 @@ snapshots:
       content-type: 1.0.5
       cookie: 0.7.2
       cookie-signature: 1.2.2
-      debug: 4.4.0
+      debug: 4.4.3
       depd: 2.0.0
       encodeurl: 2.0.0
       escape-html: 1.0.3
@@ -7835,7 +7835,7 @@ snapshots:
       call-bound: 1.0.3
       define-properties: 1.2.1
       functions-have-names: 1.2.3
-      hasown: 2.0.2
+      hasown: 2.0.4
       is-callable: 1.2.7
 
   functions-have-names@1.2.3: {}
@@ -7854,7 +7854,7 @@ snapshots:
       get-proto: 1.0.1
       gopd: 1.2.0
       has-symbols: 1.1.0
-      hasown: 2.0.2
+      hasown: 2.0.4
       math-intrinsics: 1.1.0
 
   get-own-enumerable-property-symbols@3.0.2: {}
@@ -8052,7 +8052,7 @@ snapshots:
   http-proxy-agent@7.0.2:
     dependencies:
       agent-base: 7.1.4
-      debug: 4.4.0
+      debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
@@ -8066,7 +8066,7 @@ snapshots:
   https-proxy-agent@7.0.6:
     dependencies:
       agent-base: 7.1.4
-      debug: 4.4.0
+      debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
 
@@ -8110,7 +8110,7 @@ snapshots:
   internal-slot@1.1.0:
     dependencies:
       es-errors: 1.3.0
-      hasown: 2.0.2
+      hasown: 2.0.4
       side-channel: 1.1.0
 
   ip-address@10.1.0: {}
@@ -8224,7 +8224,7 @@ snapshots:
       call-bound: 1.0.3
       gopd: 1.2.0
       has-tostringtag: 1.0.2
-      hasown: 2.0.2
+      hasown: 2.0.4
 
   is-regexp@1.0.0: {}
 
@@ -8990,12 +8990,12 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  next-pwa@5.6.0(@babel/core@7.28.5)(@types/babel__core@7.20.5)(next@16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(webpack@5.98.0):
+  next-pwa@5.6.0(@babel/core@7.28.5)(@types/babel__core@7.20.5)(next@16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(webpack@5.98.0):
     dependencies:
       babel-loader: 8.4.1(@babel/core@7.28.5)(webpack@5.98.0)
       clean-webpack-plugin: 4.0.0(webpack@5.98.0)
       globby: 11.1.0
-      next: 16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      next: 16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       terser-webpack-plugin: 5.3.12(webpack@5.98.0)
       workbox-webpack-plugin: 6.6.0(@types/babel__core@7.20.5)(webpack@5.98.0)
       workbox-window: 6.6.0
@@ -9008,15 +9008,15 @@ snapshots:
       - uglify-js
       - webpack
 
-  next-seo@6.6.0(next@16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(react-dom@19.0.0(react@19.0.0))(react@19.0.0):
+  next-seo@6.6.0(next@16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(react-dom@19.0.0(react@19.0.0))(react@19.0.0):
     dependencies:
-      next: 16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      next: 16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
 
-  next@16.4.1(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0):
+  next@16.5.0-canary.39(@babel/core@7.28.5)(@types/node@20.17.19)(react-dom@19.0.0(react@19.0.0))(react@19.0.0):
     dependencies:
-      '@next/env': 16.4.1
+      '@next/env': 16.5.0-canary.39
       '@swc/helpers': 0.5.23
       baseline-browser-mapping: 2.10.12
       caniuse-lite: 1.0.30001700
@@ -9025,14 +9025,14 @@ snapshots:
       react-dom: 19.0.0(react@19.0.0)
       styled-jsx: 5.1.6(@babel/core@7.28.5)(react@19.0.0)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 16.4.1
-      '@next/swc-darwin-x64': 16.4.1
-      '@next/swc-linux-arm64-gnu': 16.4.1
-      '@next/swc-linux-arm64-musl': 16.4.1
-      '@next/swc-linux-x64-gnu': 16.4.1
-      '@next/swc-linux-x64-musl': 16.4.1
-      '@next/swc-win32-arm64-msvc': 16.4.1
-      '@next/swc-win32-x64-msvc': 16.4.1
+      '@next/swc-darwin-arm64': 16.5.0-canary.39
+      '@next/swc-darwin-x64': 16.5.0-canary.39
+      '@next/swc-linux-arm64-gnu': 16.5.0-canary.39
+      '@next/swc-linux-arm64-musl': 16.5.0-canary.39
+      '@next/swc-linux-x64-gnu': 16.5.0-canary.39
+      '@next/swc-linux-x64-musl': 16.5.0-canary.39
+      '@next/swc-win32-arm64-msvc': 16.5.0-canary.39
+      '@next/swc-win32-x64-msvc': 16.5.0-canary.39
       sharp: 0.35.5(@types/node@20.17.19)
     transitivePeerDependencies:
       - '@babel/core'
@@ -9169,7 +9169,7 @@ snapshots:
 
   package-json-from-dist@1.0.1: {}
 
-  papaparse@5.5.2: {}
+  papaparse@5.7.1: {}
 
   parent-module@1.0.1:
     dependencies:
