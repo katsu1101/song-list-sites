@@ -1,10 +1,8 @@
 // src/site/types.ts
 
-export type SiteId = "linca" | "reshra";
-
 export type SiteConfig = Readonly<{
 
-  id: string; // "linca" | "reshra"
+  id: string; // "linca"
   
   // public/<assetDir>/... に置くもの（favicon, manifest, og-image等）
   assetDir: string;

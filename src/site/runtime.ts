@@ -7,4 +7,3 @@ const normalizeBasePath = (value: string | undefined): string => {
 };
 
 export const basePath = normalizeBasePath(process.env.NEXT_PUBLIC_BASE_PATH);
-// export const siteId = (process.env.NEXT_PUBLIC_SITE_ID === "reshra" ? "reshra" : "linca") as const;
