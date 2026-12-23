@@ -8,11 +8,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout source (song-list-sites)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
           # cache: npm
 
       #- run: npm ci
@@ -40,7 +40,7 @@ jobs:
 
       # 外部repoの gh-pages を別フォルダにチェックアウト
       - name: Checkout target repo (gh-pages)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: katsu1101/song-list-linca-tojou
           ref: gh-pages
