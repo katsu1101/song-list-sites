@@ -1,5 +1,8 @@
 # 戸定梨香ちゃんの歌リスト
 
+> [!IMPORTANT]
+> このリポジトリでの運用は終了しました。戸定梨香ちゃんの歌リストは [katsu1101/song-list-linca-tojou](https://github.com/katsu1101/song-list-linca-tojou) へ移行しています。今後の更新はそちらで行ってください。
+
 千葉県ご当地VTuber戸定梨香さんがYouTube上で歌った歌を、管理・検索するためのNext.jsアプリケーションです。
 
 ## サイトURL
